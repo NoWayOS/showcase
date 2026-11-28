@@ -2,6 +2,6 @@
 # with the nightly nowayos/pds/rust-toolchain.toml pins (rust-sel4's), and
 # NoWayOS's make targets refuse any other. Used only inside the dev container.
 [toolchain]
-channel = "nightly-2026-04-04"
+channel = "nightly-2026-08-21"
 profile = "minimal"
 components = ["rust-src", "rustfmt", "clippy"]
