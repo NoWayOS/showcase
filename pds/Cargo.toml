@@ -46,10 +46,10 @@ publish = false
 
 [workspace.dependencies]
 # rust-sel4 is not on crates.io. The commit NoWayOS's pds/Cargo.toml pins
-# (tag v5.0.0) and no other: `make pds-deny` refuses any other commit
+# (tag v6.0.0) and no other: `make pds-deny` refuses any other commit
 # (nowayos/tools/check-git-pins). A supply-chain change: Showcase's first git
 # source, BSD-2-Clause.
-sel4-microkit = { git = "https://github.com/seL4/rust-sel4", rev = "d441a880938209f661201704dfbee7b91c5aa905", default-features = false }
+sel4-microkit = { git = "https://github.com/seL4/rust-sel4", rev = "c819c27b076130cba9821c4555f23773e4b0bffd", default-features = false }
 
 # NoWayOS's crates, from the clone beside this one, by path: its UI
 # loop and display records for the UI PD, and the PDs Showcase runs from
